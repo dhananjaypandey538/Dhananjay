@@ -1,1 +1,40 @@
-# Dhananjay
+<html>
+<head>
+
+<meta name="short web" content="width=device-width, initial-scale-1.0">
+
+<title>My Card</title>
+
+<style>
+
+margin: 0px;
+
+padding: 0px;
+
+box-sizing: border-box;
+
+B
+
+
+body{
+
+background:purple;
+
+</style>
+
+</head>
+
+<body>
+<div>
+
+<img src="image.png" alt="Dhananjay Photo">
+
+<h1>Hay this is dhananjay</h1>
+
+<p>I am a Computer Science student. I study coding 
+
+</div>
+
+</body>
+
+</html>
